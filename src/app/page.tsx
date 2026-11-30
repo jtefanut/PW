@@ -134,6 +134,36 @@ export default function IndexPage() {
         </div>
       </div>
 
+      {/* Figure - reprezentare schematică */}
+      <div className="max-w-7xl mx-auto px-6 py-8">
+        <figure className="bg-card rounded-lg border border-border p-6 text-center">
+          <div className="flex items-center justify-center gap-4 mb-4">
+            <ShieldAlert className="w-16 h-16 text-accent/30" />
+            <Activity className="w-12 h-12 text-success/30" />
+            <Database className="w-12 h-12 text-warning/30" />
+          </div>
+          <figcaption className="text-xs text-text-muted">
+            Reprezentare schematică a arhitecturii platformei Eloquence Security (SOC, Threat Intel, Asset Management).
+          </figcaption>
+        </figure>
+      </div>
+
+      {/* Resurse externe */}
+      <div className="max-w-7xl mx-auto px-6 pb-8">
+        <h3 className="text-sm font-semibold text-text-primary mb-3">Resurse externe</h3>
+        <div className="flex flex-wrap gap-4">
+          <a href="https://www.cert-ro.ro" target="_blank" rel="noopener noreferrer" className="text-xs text-accent hover:underline">
+            CERT-RO (extern)
+          </a>
+          <a href="https://attack.mitre.org" target="_blank" rel="noopener noreferrer" className="text-xs text-accent hover:underline">
+            MITRE ATT&CK (extern)
+          </a>
+          <a href="https://nvd.nist.gov" target="_blank" rel="noopener noreferrer" className="text-xs text-accent hover:underline">
+            NVD - National Vulnerability Database (extern)
+          </a>
+        </div>
+      </div>
+
       {/* Footer */}
       <footer className="border-t border-border bg-card">
         <div className="max-w-7xl mx-auto px-6 py-4 flex flex-col md:flex-row justify-between items-center gap-4">
