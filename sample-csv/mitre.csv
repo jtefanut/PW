@@ -1,0 +1,14 @@
+tactic,technique,subtechnique,coverage,threatGroups
+Reconnaissance,Active Scanning,Scanning IP Blocks,85%,APT29
+Resource Development,Acquire Infrastructure,Domains,70%,Lazarus
+Initial Access,Phishing,Spearphishing Attachment,92%,Emotet
+Execution,Command and Scripting Interpreter,PowerShell,78%,Cobalt Strike
+Persistence,Boot or Logon Autostart Execution,Registry Run Keys,65%,TrickBot
+Privilege Escalation,Access Token Manipulation,Token Impersonation,55%,APT28
+Defense Evasion,Obfuscated Files or Information,Software Packing,40%,Generic
+Credential Access,Brute Force,Password Spraying,88%,Multiple
+Discovery,Account Discovery,Local Account,72%,APT41
+Lateral Movement,Remote Services,SMB/Windows Admin Shares,60%,Ransomware
+Collection,Data from Local System,Files and Directories,50%,Insider
+Exfiltration,Exfiltration Over C2 Channel,Exfiltration Over Web Service,45%,APT40
+Impact,Data Encrypted for Impact,Ransomware,90%,Ryuk

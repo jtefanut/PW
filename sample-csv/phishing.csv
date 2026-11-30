@@ -1,0 +1,9 @@
+sender,subject,riskScore,spf,dmarc,status
+security@paypal-verif.com,Account verification required,92/100,Fail,Fail,Quarantined
+invoice@quickbooks.net,Invoice #INV-4421,15/100,Pass,Pass,Clean
+hr@company-payroll.xyz,Salary statement December,88/100,Fail,Fail,Quarantined
+newsletter@github.com,GitHub Security Update,5/100,Pass,Pass,Clean
+support@micros0ft-login.com,Your account will be suspended,95/100,Fail,Fail,Quarantined
+billing@stripe-payments.co,Payment receipt #4421,22/100,Pass,Pass,Clean
+alert@bank-secure-verify.net,Unusual login activity,91/100,Fail,Fail,Quarantined
+updates@linkedin.com,New connection request,3/100,Pass,Pass,Clean

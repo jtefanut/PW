@@ -1,0 +1,33 @@
+import { jwtVerify } from "jose";
+import { cookies } from "next/headers";
+import { NextResponse } from "next/server";
+import type { NextRequest } from "next/server";
+
+const SECRET = new TextEncoder().encode(process.env.NEXTAUTH_SECRET || "dev-secret-change-me");
+
+const PUBLIC_PATHS = ["/login", "/register", "/api/auth"];
+
+export async function middleware(req: NextRequest) {
+  const path = req.nextUrl.pathname;
+
+  if (PUBLIC_PATHS.some((p) => path.startsWith(p))) {
+    return NextResponse.next();
+  }
+
+  const session = cookies().get("session")?.value;
+
+  if (!session) {
+    return NextResponse.redirect(new URL("/login", req.url));
+  }
+
+  try {
+    await jwtVerify(session, SECRET);
+    return NextResponse.next();
+  } catch {
+    return NextResponse.redirect(new URL("/login", req.url));
+  }
+}
+
+export const config = {
+  matcher: ["/((?!api|_next/static|_next/image|favicon.ico).*)"],
+};

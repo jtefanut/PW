@@ -1,0 +1,11 @@
+name,type,criticality,ipAddress,domain,owner,isActive
+WEB-PROD-01,server,critical,10.0.1.10,web-prod-01.acme.com,Infra Team,true
+DB-PROD-01,server,critical,10.0.1.20,db-prod-01.acme.com,Infra Team,true
+MAIL-EXCHANGE-01,server,high,10.0.1.30,mail.acme.com,Infra Team,true
+WKS-MARKETING-45,workstation,medium,10.0.5.45,wks-45.acme.com,John Doe,true
+WKS-FINANCE-12,workstation,high,10.0.5.12,wks-12.acme.com,Jane Smith,true
+FW-EDGE-01,network,critical,10.0.0.1,fw-edge.acme.com,Network Team,true
+APP-CRM-01,application,high,10.0.2.5,crm.acme.com,Dev Team,true
+DOMAIN-ACME,domain,high,,acme.com,IT Admin,true
+CLOUD-AWS-01,cloud,medium,,aws-acme,Cloud Team,true
+IOT-SENSOR-03,iot,low,10.0.6.3,sensor-03.acme.com,IoT Team,false

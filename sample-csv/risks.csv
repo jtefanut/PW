@@ -1,0 +1,9 @@
+id,title,probability,impact,score,status
+RISK-001,Unpatched internet-facing server,high,high,25,open
+RISK-002,No MFA on admin accounts,medium,critical,20,mitigating
+RISK-003,Legacy Windows 2008 R2,high,medium,18,open
+RISK-004,Third-party vendor access,low,high,10,accepted
+RISK-005,Unencrypted database backups,medium,high,15,mitigating
+RISK-006,Missing security awareness training,high,medium,16,open
+RISK-007,Outdated firewall firmware,medium,medium,12,mitigating
+RISK-008,Shared admin credentials,low,critical,14,accepted

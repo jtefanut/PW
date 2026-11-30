@@ -1,0 +1,9 @@
+id,title,type,status,assessor,date
+ASM-001,Annual Penetration Test,External,Completed,SecureCorp,2024-10-15
+ASM-002,Internal Vulnerability Scan,Internal,In Progress,SOC Team,2024-11-20
+ASM-003,ISO 27001 Gap Analysis,Compliance,Completed,CertBody,2024-09-05
+ASM-004,Cloud Security Review,Cloud,Scheduled,CloudSec,2024-12-10
+ASM-005,Web Application Pentest,External,Completed,SecureCorp,2024-11-01
+ASM-006,Network Infrastructure Audit,Internal,In Progress,Infra Team,2024-11-25
+ASM-007,Phishing Simulation,Internal,Completed,SOC Team,2024-10-30
+ASM-008,Endpoint Security Review,Internal,Scheduled,SOC Team,2024-12-15

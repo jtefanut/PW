@@ -1,0 +1,9 @@
+name,email,role,organization,status
+Sarah Connor,sarah@acme.com,Org Admin,Acme Corp,Active
+Mike Ross,mike@acme.com,SOC Analyst,Acme Corp,Active
+Alex Rivera,alex@globex.com,Security Engineer,Globex,Active
+John Smith,john@globex.com,Auditor,Globex,Active
+Emily Chen,emily@acme.com,Compliance Officer,Acme Corp,Active
+David Park,david@globex.com,Read-only User,Globex,Active
+Lisa Wang,lisa@acme.com,SOC Analyst,Acme Corp,Active
+Tom Brown,tom@globex.com,Security Engineer,Globex,Inactive

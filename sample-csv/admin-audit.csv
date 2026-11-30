@@ -1,0 +1,9 @@
+time,user,action,entity
+10:42:15,sarah@acme.com,asset.create,WEB-PROD-02
+10:38:02,mike@acme.com,incident.update,INC-001
+10:35:44,alex@globex.com,vulnerability.patch,CVE-2024-12345
+10:30:11,john@globex.com,report.download,Monthly Security Report
+10:25:33,emily@acme.com,compliance.assess,A.9.1.1
+10:20:15,david@globex.com,asset.read,FW-EDGE-01
+10:15:42,lisa@acme.com,incident.create,INC-009
+10:10:00,tom@globex.com,user.deactivate,Tom Brown

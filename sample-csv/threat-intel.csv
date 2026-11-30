@@ -1,0 +1,9 @@
+value,type,confidence,source,firstSeen,lastSeen,isActive
+185.220.101.42,ip,90,AbuseIPDB,2024-11-28,2024-11-29,true
+evil-domain.xyz,domain,85,URLhaus,2024-11-27,2024-11-29,true
+a1b2c3d4e5f6a7b8c9d0e1f2a3b4c5d6,hash,75,VirusTotal,2024-11-26,2024-11-28,true
+http://phish.site/login,url,95,PhishTank,2024-11-25,2024-11-29,true
+malware@evil.com,email,80,Spamhaus,2024-11-24,2024-11-27,true
+192.168.1.100,ip,60,Internal,2024-11-23,2024-11-28,false
+trojan.exe,hash,92,VirusTotal,2024-11-22,2024-11-29,true
+phishing-kit.net,domain,88,URLhaus,2024-11-21,2024-11-29,true

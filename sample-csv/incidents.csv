@@ -1,0 +1,9 @@
+id,title,severity,status,assignedTo,startedAt,resolvedAt
+INC-001,Suspicious login detected in Brussels office,high,open,Sarah Connor,2024-11-28T10:42:00,
+INC-002,Phishing campaign targeting Finance department,critical,investigating,Mike Ross,2024-11-28T05:38:00,
+INC-003,Malware detected on workstation WKS-44,high,resolved,Sarah Connor,2024-11-27T14:20:00,2024-11-27T18:45:00
+INC-004,Data exfiltration attempt from DB server,critical,open,Alex Rivera,2024-11-25T09:15:00,
+INC-005,Unauthorized access to admin panel,medium,resolved,John Smith,2024-11-24T16:30:00,2024-11-24T20:00:00
+INC-006,DDoS attack on web server,high,resolved,Mike Ross,2024-11-22T11:00:00,2024-11-22T15:30:00
+INC-007,Ransomware indicators on file server,critical,open,Sarah Connor,2024-11-20T08:00:00,
+INC-008,Brute force attack on VPN,medium,resolved,Alex Rivera,2024-11-18T22:00:00,2024-11-19T02:00:00
